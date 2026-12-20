@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sup, I'm Denmark327
 
-<!--
-**Denmark327/Denmark327** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer · Building useful little tools
 
-Here are some ideas to get you started:
+**Which languages do you speak?**
+Native Finnish, learning Romanian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a test automation engineer. Probably debugging something. Based in Nagoya.
+
+**What do you work with?**
+`JavaScript` · `PHP` · `Python & Flask` · `Java & Kotlin` · `Bash`.
+
+**What do you do outside of code?**
+Into podcasts and home labs. Usually outside when the weather cooperates.
